@@ -78,7 +78,7 @@ BorrowHub-for Campus/
 │       ├── index.jsp              # Entry JSP
 │       └── views/
 │           └── admin.jsp          # Server-rendered admin management page
-└── README.md                      # Documentation & viva presentation guide
+└── README.md                      # Documentation 
 ```
 
 ---
